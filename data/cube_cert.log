@@ -1,0 +1,6 @@
+base n=100 K=74 cnf_sha=6ab4617b33afc9b7 split=12,24,30,20 cubes=16
+c100_000.cnf sha=71cb3ab46c0242ed [s UNSATISFIABLE] solve=7s proofKB=12476 [drat-trim s VERIFIED rc=0] check=6s
+c100_001.cnf sha=8ec454fccf635b6a [s UNSATISFIABLE] solve=36s proofKB=55100 [drat-trim s VERIFIED rc=0] check=37s
+c100_004.cnf sha=c0b157dfab02e005 [s UNSATISFIABLE] solve=38s proofKB=56924 [drat-trim s VERIFIED rc=0] check=44s
+c100_002.cnf sha=a0a6b7338d625766 [s UNSATISFIABLE] solve=49s proofKB=64920 [drat-trim s VERIFIED rc=0] check=58s
+c100_003.cnf sha=f8e6ff0feed8f58d [s UNSATISFIABLE] solve=120s proofKB=150144 [drat-trim s VERIFIED rc=0] check=172s
