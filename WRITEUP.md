@@ -143,10 +143,12 @@ SHA-256 prefix.
 | 84 | 63 | whole CNF | 115 s | 306 s | 126 MB |
 | 88 | 66 | whole CNF | 384 s | 1126 s | 333 MB |
 | 90 | 67 | whole CNF | 544 s | 1895 s | 560 MB |
+| 92 | 68 | 16 cubes | 2694 s | 3619 s | 2350 MB |
 | 99 | 74 | whole CNF | 1370 s | 4398 s | 1042 MB |
+| 100 | 74 | 16 cubes | 3893 s | 5808 s | 3934 MB |
 
-25 instances; total 0.7 h of solving and 2.3 h of checking, one core each.
-Non-jump n <= 109: 30. Not yet certified (running): 92, 100, 104, 105, 108.
+27 instances; total 2.6 h of solving and 4.9 h of checking, one core each.
+Non-jump n <= 109: 30. Not yet certified (running): 104, 105, 108.
 <!--/CERT-->
 
 ## 5. Values
