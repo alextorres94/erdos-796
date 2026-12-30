@@ -13,9 +13,9 @@ They come from a recomputation of every value from n = 1. For each n we give:
   `code/verify_witnesses.py` (14 lines of plain Python).
 - **Upper bound:** a proof that a set one larger does not exist.
   - Every n: an OR-Tools CP-SAT optimality proof (maximisation, §3).
-  - Every n that needs one (§4): also a DRAT proof of unsatisfiability, produced by kissat and checked
-    by drat-trim (§4). These need no trust in any solver or in our search code beyond the CNF
-    generator (`code/gen_cnf2.py`, 76 lines). Its encoding was tested against the published
+  - Every n that needs one (30 values; §4): also a DRAT proof of unsatisfiability, produced by
+    kissat and checked by drat-trim. These need no trust in kissat, CP-SAT or our search code,
+    only in the CNF generator (`code/gen_cnf2.py`, 76 lines). Its encoding was tested against the published
     values (OEIS) for every n ≤ 45, at both K = g₃(n) and K = g₃(n)+1 (`code/test_cnf_small.py`).
 
 **Prior work.**
@@ -146,14 +146,15 @@ SHA-256 prefix.
 | 84 | 63 | whole CNF | 115 s | 306 s | 126 MB |
 | 88 | 66 | whole CNF | 384 s | 1126 s | 333 MB |
 | 90 | 67 | whole CNF | 544 s | 1895 s | 560 MB |
-| 92 | 68 | 16 cubes | 2694 s | 3619 s | 2350 MB |
+| 92 | 68 | 16 cubes, 16 proofs | 2694 s | 3619 s | 2350 MB |
 | 99 | 74 | whole CNF | 1370 s | 4398 s | 1042 MB |
-| 100 | 74 | 16 cubes | 3893 s | 5808 s | 3934 MB |
-| 104 | 77 | 32 cubes | 7004 s | 9605 s | 6863 MB |
-| 105 | 77 | 32 cubes | 12974 s | 19206 s | 12400 MB |
+| 100 | 74 | 16 cubes, 16 proofs | 3893 s | 5808 s | 3934 MB |
+| 104 | 77 | 32 cubes, 32 proofs | 7004 s | 9605 s | 6863 MB |
+| 105 | 77 | 32 cubes, 32 proofs | 12974 s | 19206 s | 12400 MB |
+| 108 | 79 | 64 cubes (6 split again), 106 proofs | 38764 s | 57471 s | 35114 MB |
 
-29 instances; total 8.1 h of solving and 12.9 h of checking, one core each.
-Non-jump n <= 109: 30. Not yet certified (running): 108.
+30 instances; total 18.9 h of solving and 28.9 h of checking, one core each.
+Non-jump n <= 109: 30. All certified.
 <!--/CERT-->
 
 ## 5. Values
@@ -212,6 +213,6 @@ python3 code/gen_cnf2.py 92 68 U.json > f.cnf  # a single instance
 ## 7. Limits
 
 - The CP-SAT upper bounds are solver-trusted.
-- The DRAT certificates (status in §4) rely on the correctness of `gen_cnf2.py` and of
-  Lemmas A–C, which are short and elementary.
+- The DRAT certificates cover every n ≤ 109 that needs one. They rely on the correctness of
+  `gen_cnf2.py` and of Lemmas A–C, which are short and elementary.
 - Nothing here concerns the asymptotics of g₃.
