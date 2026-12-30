@@ -202,9 +202,10 @@ drat-trim (github.com/marijnheule/drat-trim), placed at `tools/kissat/build/kiss
 pip install ortools
 python3 code/verify_witnesses.py              # every lower bound, from the definition
 python3 code/run_seq2.py N 14400               # CP-SAT, continues data/seq.jsonl
-python3 code/certify_chain.py N                # DRAT chain (needs kissat and drat-trim)
-python3 code/cube_certify.py n k              # one n, split into 2^k cubes
-python3 code/refine.py 108 6 47,55,59,61,62,63 3  # n = 108, six cubes split again
+python3 code/certify_chain.py 91               # DRAT, whole CNFs, non-jump n <= 90
+python3 code/certify_chain.py 99 99            # ... and n = 99
+python3 code/cube_certify.py 92:4 100:4 104:5 105:5 -P 4   # cubes
+python3 code/refine.py 108 6 47,55,59,61,62,63 3 -P 4      # n = 108, six cubes split again
 python3 code/check_log.py 109                  # every non-jump n has a verified certificate
 python3 code/test_cnf_small.py                 # CNF encoding vs. the values, n <= 45
 python3 code/gen_cnf2.py 92 68 U.json > f.cnf  # a single instance
