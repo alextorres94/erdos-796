@@ -33,6 +33,10 @@ No asymptotic statement is claimed. The asymptotic question of #796 is not touch
 
 ## 2. Two reductions (both elementary)
 
+The block structure below is the one Nicolas Fernando Martini uses for #425 (his smooth-core /
+big-prime decomposition, rolottr/erdos-425-exact-f2-n110, 25 Dec 2026), and that we used there
+too (alextorres94/erdos-425). Lemma 1 is its form for "at most two representations".
+
 Write s = ⌊√n⌋. For a prime p > s put m_p = ⌊n/p⌋ (so m_p ≤ s), and call
 B_p = {p·u : 1 ≤ u ≤ m_p} the **block** of p. Two blocks are disjoint, because the product of
 two primes above √n exceeds n. For A ⊆ [n] put S_p = {u : pu ∈ A}.
