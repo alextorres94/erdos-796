@@ -8,7 +8,7 @@ Clauses:
   * a prefix counter c[k][j] <-> "at least j of x_1..x_k" (only the implied direction
     c -> ... is needed for the at-least, and ... -> c for the at-most), with
     not c[k][U_k + 1] for each bound U_k, and c[n][K];
-  * symmetry breaking (i) and (ii) as in gen_cnf.py (WLOG)."""
+  * symmetry breaking (i) and (ii) of Lemma B (WLOG)."""
 import sys, json
 from itertools import combinations
 sys.path.insert(0, __file__.rsplit('/', 1)[0])

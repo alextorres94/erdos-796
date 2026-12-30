@@ -1,5 +1,6 @@
 #!/bin/bash
 # certify_cube.sh CUBE.cnf LOG : kissat --unsat with binary DRAT proof, drat-trim (backward), one log line
+[ -f "$1" ] || exit 0   # cube already taken by another worker
 set -u
 c=$1; log=$2; D=$(cd "$(dirname "$0")/.." && pwd); p=${c%.cnf}.drat
 s=$(date +%s); r=$($D/tools/kissat/build/kissat -q --unsat "$c" "$p" | grep '^s '); e=$(date +%s)

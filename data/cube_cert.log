@@ -131,3 +131,53 @@ c105_031.cnf sha=7ac4011b2a016bc3 [s UNSATISFIABLE] solve=2190s proofKB=1921480 
 c108_032.cnf sha=985442524982f34f [s UNSATISFIABLE] solve=5s proofKB=5232 [drat-trim s VERIFIED rc=0] check=3s
 c108_033.cnf sha=1444afc7a8bff2b0 [s UNSATISFIABLE] solve=10s proofKB=19568 [drat-trim s VERIFIED rc=0] check=10s
 c108_034.cnf sha=841721754494cc9e [s UNSATISFIABLE] solve=16s proofKB=26916 [drat-trim s VERIFIED rc=0] check=16s
+c108_035.cnf sha=83017e485f5ab4b2 [s UNSATISFIABLE] solve=92s proofKB=110532 [drat-trim s VERIFIED rc=0] check=107s
+c108_036.cnf sha=050e64249e5fcfdc [s UNSATISFIABLE] solve=26s proofKB=44860 [drat-trim s VERIFIED rc=0] check=28s
+c108_037.cnf sha=7d88bf6187880011 [s UNSATISFIABLE] solve=50s proofKB=78888 [drat-trim s VERIFIED rc=0] check=66s
+c108_029.cnf sha=9ba38a5a887d74cb [s UNSATISFIABLE] solve=552s proofKB=549944 [drat-trim s VERIFIED rc=0] check=767s
+c108_038.cnf sha=c34e7b718d73fe81 [s UNSATISFIABLE] solve=269s proofKB=320340 [drat-trim s VERIFIED rc=0] check=447s
+c108_040.cnf sha=a4ed80f09013aaa9 [s UNSATISFIABLE] solve=15s proofKB=25300 [drat-trim s VERIFIED rc=0] check=14s
+c108_041.cnf sha=ab354b8f98016a23 [s UNSATISFIABLE] solve=58s proofKB=88084 [drat-trim s VERIFIED rc=0] check=73s
+c108_042.cnf sha=b3ade38b2b1de284 [s UNSATISFIABLE] solve=55s proofKB=74944 [drat-trim s VERIFIED rc=0] check=62s
+c108_039.cnf sha=e1b748bdbff326ea [s UNSATISFIABLE] solve=606s proofKB=599732 [drat-trim s VERIFIED rc=0] check=862s
+c108_043.cnf sha=40a2af218b2f046b [s UNSATISFIABLE] solve=342s proofKB=387500 [drat-trim s VERIFIED rc=0] check=502s
+c108_044.cnf sha=e1242977b1125009 [s UNSATISFIABLE] solve=299s proofKB=331728 [drat-trim s VERIFIED rc=0] check=431s
+sub n=108 cube=047 cube_sha=c63c19bebb90ac6a split=20,6,15 cubes=8
+sub n=108 cube=055 cube_sha=9d093a1b43b3df8e split=20,6,15 cubes=8
+sub n=108 cube=059 cube_sha=1e01e861e1ec1de6 split=20,6,15 cubes=8
+sub n=108 cube=061 cube_sha=d06e8f0310ff9d7f split=20,6,15 cubes=8
+sub n=108 cube=062 cube_sha=266ac7cef7bf9198 split=20,6,15 cubes=8
+sub n=108 cube=063 cube_sha=68376f8b3d755b32 split=20,6,15 cubes=8
+c108_045.cnf sha=ed7f91bbd571e4a3 [s UNSATISFIABLE] solve=458s proofKB=492540 [drat-trim s VERIFIED rc=0] check=898s
+c108_030.cnf sha=a398dd0b36172cad [s UNSATISFIABLE] solve=1806s proofKB=1495272 [drat-trim s VERIFIED rc=0] check=3454s
+c108_047_07.cnf sha=b31bfba51ea51850 [s UNSATISFIABLE] solve=624s proofKB=443140 [drat-trim s VERIFIED rc=0] check=999s
+c108_055_07.cnf sha=540312e58ea65453 [s UNSATISFIABLE] solve=852s proofKB=552892 [drat-trim s VERIFIED rc=0] check=1302s
+c108_059_07.cnf sha=52cce0b187af7373 [s UNSATISFIABLE] solve=335s proofKB=248696 [drat-trim s VERIFIED rc=0] check=411s
+c108_063_07.cnf sha=f31e86a06ae6ec59 [s UNSATISFIABLE] solve=1168s proofKB=712684 [drat-trim s VERIFIED rc=0] check=1685s
+c108_061_07.cnf sha=936c3d7e4fab21d5 [s UNSATISFIABLE] solve=380s proofKB=293976 [drat-trim s VERIFIED rc=0] check=504s
+c108_046.cnf sha=c97af1f6aa2108c1 [s UNSATISFIABLE] solve=1864s proofKB=1147548 [drat-trim s VERIFIED rc=0] check=2172s
+c108_063_03.cnf sha=da113052027d92c4 [s UNSATISFIABLE] solve=523s proofKB=412940 [drat-trim s VERIFIED rc=0] check=644s
+c108_062_07.cnf sha=28f604d585a2a4f8 [s UNSATISFIABLE] solve=990s proofKB=708100 [drat-trim s VERIFIED rc=0] check=1205s
+c108_063_05.cnf sha=eab5dae1b4e0bcb9 [s UNSATISFIABLE] solve=857s proofKB=645308 [drat-trim s VERIFIED rc=0] check=983s
+c108_047_03.cnf sha=cbd45dbcfb4a962d [s UNSATISFIABLE] solve=233s proofKB=283672 [drat-trim s VERIFIED rc=0] check=374s
+c108_047_05.cnf sha=14a09f6ef8dc6fe4 [s UNSATISFIABLE] solve=338s proofKB=385484 [drat-trim s VERIFIED rc=0] check=506s
+c108_031.cnf sha=cd28e974be3c78c0 [s UNSATISFIABLE] solve=3542s proofKB=2736972 [drat-trim s VERIFIED rc=0] check=5912s
+c108_048.cnf sha=2e4886cdeb0dbde5 [s UNSATISFIABLE] solve=11s proofKB=19428 [drat-trim s VERIFIED rc=0] check=10s
+c108_049.cnf sha=6696610dbc5f71d1 [s UNSATISFIABLE] solve=32s proofKB=55700 [drat-trim s VERIFIED rc=0] check=37s
+c108_050.cnf sha=b8aefbf8cd2dee3e [s UNSATISFIABLE] solve=112s proofKB=149432 [drat-trim s VERIFIED rc=0] check=146s
+c108_055_03.cnf sha=7b885e9e2072c3d3 [s UNSATISFIABLE] solve=283s proofKB=330504 [drat-trim s VERIFIED rc=0] check=433s
+c108_047_06.cnf sha=2583ac36b8b7f024 [s UNSATISFIABLE] solve=558s proofKB=582812 [drat-trim s VERIFIED rc=0] check=848s
+c108_052.cnf sha=09a7e0644e847084 [s UNSATISFIABLE] solve=123s proofKB=171136 [drat-trim s VERIFIED rc=0] check=179s
+c108_056.cnf sha=c21f18250d347b43 [s UNSATISFIABLE] solve=90s proofKB=123732 [drat-trim s VERIFIED rc=0] check=121s
+c108_063_06.cnf sha=b7205cd783ad85ce [s UNSATISFIABLE] solve=1180s proofKB=1046336 [drat-trim s VERIFIED rc=0] check=1809s
+c108_059_03.cnf sha=c6f8498daf29ed26 [s UNSATISFIABLE] solve=148s proofKB=188168 [drat-trim s VERIFIED rc=0] check=200s
+c108_055_06.cnf sha=07d010b04e027f23 [s UNSATISFIABLE] solve=330s proofKB=340612 [drat-trim s VERIFIED rc=0] check=462s
+c108_055_05.cnf sha=5983d11b4bd7ccf7 [s UNSATISFIABLE] solve=461s proofKB=462860 [drat-trim s VERIFIED rc=0] check=632s
+c108_059_05.cnf sha=838ead1b0b880463 [s UNSATISFIABLE] solve=198s proofKB=250604 [drat-trim s VERIFIED rc=0] check=276s
+c108_061_03.cnf sha=598f41b3112d541a [s UNSATISFIABLE] solve=170s proofKB=215408 [drat-trim s VERIFIED rc=0] check=251s
+c108_059_06.cnf sha=9d86aa342cb9d438 [s UNSATISFIABLE] solve=359s proofKB=397136 [drat-trim s VERIFIED rc=0] check=541s
+c108_061_05.cnf sha=a21176f6bece51c6 [s UNSATISFIABLE] solve=239s proofKB=283584 [drat-trim s VERIFIED rc=0] check=332s
+c108_061_06.cnf sha=fdc994bc6e7c83ca [s UNSATISFIABLE] solve=396s proofKB=416832 [drat-trim s VERIFIED rc=0] check=600s
+c108_062_05.cnf sha=17c117089e273ff6 [s UNSATISFIABLE] solve=310s proofKB=350076 [drat-trim s VERIFIED rc=0] check=482s
+c108_062_03.cnf sha=157e1de2538761f1 [s UNSATISFIABLE] solve=486s proofKB=516600 [drat-trim s VERIFIED rc=0] check=797s
+c108_051.cnf sha=049b0fe4dd497298 [s UNSATISFIABLE] solve=374s proofKB=403684 [drat-trim s VERIFIED rc=0] check=524s

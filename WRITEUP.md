@@ -10,13 +10,13 @@ representations m = a·b with a < b and a, b ∈ A (Formal Conjectures `ErdosPro
 
 They come from a recomputation of every value from n = 1. For each n we give:
 - **Lower bound:** an explicit set, checked against the definition by
-  `code/verify_witnesses.py` (15 lines of plain Python).
+  `code/verify_witnesses.py` (14 lines of plain Python).
 - **Upper bound:** a proof that a set one larger does not exist.
   - Every n: an OR-Tools CP-SAT optimality proof (maximisation, §3).
   - Every n that needs one (§4): also a DRAT proof of unsatisfiability, produced by kissat and checked
     by drat-trim (§4). These need no trust in any solver or in our search code beyond the CNF
-    generator (`code/gen_cnf2.py`, ~90 lines). Its encoding was tested against brute-force values
-    for every n ≤ 45, at both K = g₃(n) and K = g₃(n)+1.
+    generator (`code/gen_cnf2.py`, 76 lines). Its encoding was tested against the published
+    values (OEIS) for every n ≤ 45, at both K = g₃(n) and K = g₃(n)+1 (`code/test_cnf_small.py`).
 
 **Prior work.**
 - OEIS A401834 (Manyama) lists n ≤ 65.
@@ -72,7 +72,7 @@ also satisfies:
 
 Also g₃(n−1) ≤ g₃(n) ≤ g₃(n−1) + 1, since removing n loses at most one element.
 
-## 3. The CP-SAT computation (`code/run_seq2.py`, `code/cuts.py`)
+## 3. The CP-SAT computation (`code/run_seq.py`, `code/run_seq2.py`, `code/cuts.py`)
 
 For every n in increasing order, CP-SAT **maximises** |A|. The model has:
 - a variable x_i for each i ≤ n;
@@ -86,7 +86,9 @@ Maximisation is much faster than asking whether a set of size K exists:
 - at n = 92 the decision form ran for over an hour without an answer (as in the earlier
   review), while maximisation proves g₃(92) = 67 in 56 s.
 
-Every value n ≤ 91 matches the published tables.
+Values n ≤ 87 were computed in the decision form (`code/run_seq.py`: at each n, is there a set of
+size g₃(n−1)+1?). From n = 88 on we used maximisation (`code/run_seq2.py`). Every value n ≤ 91
+matches the published tables.
 
 ## 4. DRAT certificates (`code/gen_cnf2.py`, `code/certify_chain.py`)
 
@@ -110,7 +112,8 @@ verdict and check time.
 that take hours to check. There we split the same CNF into 2^k cubes, on the k elements that
 occur most often in the 6-literal clauses (k = 4 to 6), by adding k unit clauses. Each cube is
 certified separately (`code/cube_certify.py`, log `data/cube_cert.log`). The 2^k sign patterns
-cover every assignment, so the CNF is UNSAT once every cube is.
+cover every assignment, so the CNF is UNSAT once every cube is. At n = 108 the six hardest cubes
+are split once more, on the next 3 elements, into 8 sub-cubes each (`code/refine.py`).
 
 **Checking the logs.** `code/check_log.py N` regenerates every CNF (and every cube) from
 `data/seq.jsonl`. It then confirms that the logs hold a drat-trim `s VERIFIED` line for each
@@ -200,6 +203,7 @@ python3 code/verify_witnesses.py              # every lower bound, from the defi
 python3 code/run_seq2.py N 14400               # CP-SAT, continues data/seq.jsonl
 python3 code/certify_chain.py N                # DRAT chain (needs kissat and drat-trim)
 python3 code/cube_certify.py n k              # one n, split into 2^k cubes
+python3 code/refine.py 108 6 47,55,59,61,62,63 3  # n = 108, six cubes split again
 python3 code/check_log.py 109                  # every non-jump n has a verified certificate
 python3 code/test_cnf_small.py                 # CNF encoding vs. the values, n <= 45
 python3 code/gen_cnf2.py 92 68 U.json > f.cnf  # a single instance
