@@ -52,8 +52,9 @@ determines the other factor.
 *Proof.* A factor has at most one prime above √n, and to the first power only. ∎
 
 **Lemma A (free elements).** If m_p ≤ 2 and A is valid, then A ∪ B_p is valid.
-So g₃(n) is attained by a set containing every block with m_p ≤ 2, that is, every prime
-p > n/3 and every 2p ≤ n with p prime and p > n/3.
+So g₃(n) is attained by a set containing every block with m_p ≤ 2, that is, p and (if 2p ≤ n)
+2p for every prime p with p > n/3 and p > √n. The condition p > √n makes p a block prime; it
+follows from p > n/3 when n ≥ 9, and the code tests it explicitly.
 
 *Proof.* Take an integer m with three representations in A ∪ B_p. They are not all in A, so one
 involves B_p. By Lemma 1 all of them do, and since |B_p| ≤ 2 there are at most two. ∎
@@ -122,6 +123,13 @@ are split once more, on the next 3 elements, into 8 sub-cubes each (`code/refine
 **Checking the logs.** `code/check_log.py N` regenerates every CNF (and every cube) from
 `data/seq.jsonl`. It then confirms that the logs hold a drat-trim `s VERIFIED` line for each
 SHA-256 prefix.
+
+**LRAT proofs (added 31 Dec 2026, at the referee's request).** For n = 92 (all 16 cubes) and
+n = 99 (whole CNF), LRAT proofs are published in
+[alextorres94/erdos-796-lrat](https://github.com/alextorres94/erdos-796-lrat). They can be checked
+with cake_lpr without solving again. Each was made from a fresh kissat DRAT proof by drat-trim `-L`,
+and all 17 report `s VERIFIED`. The CNFs are the ones logged here (same SHA-256 prefixes). In
+total they are 12.0 GB uncompressed and 2.5 GB xz-compressed.
 
 <!--CERT-->
 | n | K (shown impossible) | proof | kissat | drat-trim | proof size |
@@ -221,3 +229,7 @@ python3 code/gen_cnf2.py 92 68 U.json > f.cnf  # a single instance
 - The DRAT certificates cover every n ≤ 109 that needs one. They rely on the correctness of
   `gen_cnf2.py` and of Lemmas A–C, which are short and elementary.
 - Nothing here concerns the asymptotics of g₃.
+
+*Revision, 31 Dec 2026 (after the review of row qp040q).* §2, Lemma A: the gloss now states both
+conditions, p > n/3 and p > √n; the code (`code/reduced.py`, `structure`) already used both. §4:
+added the paragraph on the LRAT proofs for n = 92 and n = 99. No value or certificate changed.
