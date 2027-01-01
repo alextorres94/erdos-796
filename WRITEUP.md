@@ -124,12 +124,16 @@ are split once more, on the next 3 elements, into 8 sub-cubes each (`code/refine
 `data/seq.jsonl`. It then confirms that the logs hold a drat-trim `s VERIFIED` line for each
 SHA-256 prefix.
 
-**LRAT proofs (added 31 Dec 2026, at the referee's request).** For n = 92 (all 16 cubes) and
-n = 99 (whole CNF), LRAT proofs are published in
-[alextorres94/erdos-796-lrat](https://github.com/alextorres94/erdos-796-lrat). They can be checked
-with cake_lpr without solving again. Each was made from a fresh kissat DRAT proof by drat-trim `-L`,
-and all 17 report `s VERIFIED`. The CNFs are the ones logged here (same SHA-256 prefixes). In
-total they are 12.0 GB uncompressed and 2.5 GB xz-compressed.
+**LRAT proofs (added at the referee's request).** LRAT proofs are published in
+[alextorres94/erdos-796-lrat](https://github.com/alextorres94/erdos-796-lrat) for:
+- n = 92, all 16 cubes (31 Dec 2026);
+- n = 99, the whole CNF (31 Dec 2026);
+- n = 100, all 16 cubes (1 Jan 2027).
+
+They can be checked with cake_lpr without solving again. Each was made from a fresh kissat DRAT
+proof by drat-trim `-L`, and all 33 report `s VERIFIED`. The CNFs are the ones logged here, with
+the same SHA-256 prefixes. In total the proofs are 25.9 GB uncompressed and 5.4 GB
+xz-compressed. The referee checked n = 92 and n = 99 with cake_lpr on 1 Jan 2027.
 
 <!--CERT-->
 | n | K (shown impossible) | proof | kissat | drat-trim | proof size |
@@ -233,3 +237,6 @@ python3 code/gen_cnf2.py 92 68 U.json > f.cnf  # a single instance
 *Revision, 31 Dec 2026 (after the review of row qp040q).* §2, Lemma A: the gloss now states both
 conditions, p > n/3 and p > √n; the code (`code/reduced.py`, `structure`) already used both. §4:
 added the paragraph on the LRAT proofs for n = 92 and n = 99. No value or certificate changed.
+
+*Revision, 1 Jan 2027.* §4: LRAT proofs for the 16 cubes of n = 100 added to erdos-796-lrat; the
+paragraph above now lists all three stages. No value or certificate changed.
