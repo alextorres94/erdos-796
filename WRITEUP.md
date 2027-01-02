@@ -130,13 +130,17 @@ SHA-256 prefix.
 - n = 99, the whole CNF (31 Dec 2026), in the same repository;
 - n = 100, all 16 cubes (1 Jan 2027), in the same repository;
 - n = 104, all 32 cubes (2 Jan 2027), in
-  [alextorres94/erdos-796-lrat-104](https://github.com/alextorres94/erdos-796-lrat-104).
+  [alextorres94/erdos-796-lrat-104](https://github.com/alextorres94/erdos-796-lrat-104);
+- n = 105, all 32 cubes (2 Jan 2027): c105_000 to c105_022 in
+  [alextorres94/erdos-796-lrat-105a](https://github.com/alextorres94/erdos-796-lrat-105a),
+  c105_023 to c105_031 in
+  [alextorres94/erdos-796-lrat-105b](https://github.com/alextorres94/erdos-796-lrat-105b).
 
 They can be checked with cake_lpr without solving again. Each was made from a fresh kissat DRAT
-proof by drat-trim `-L`, and all 65 report `s VERIFIED`. The CNFs are the ones logged here, with
-the same SHA-256 prefixes. In total the proofs are 48.9 GB uncompressed and 10.2 GB
-xz-compressed. The referee checked n = 92 and n = 99 with cake_lpr on 1 Jan 2027, and n = 100
-the same day. n = 105 and n = 108 are still to come.
+proof by drat-trim `-L`, and all 97 report `s VERIFIED`. The CNFs are the ones logged here, with
+the same SHA-256 prefixes. In total the proofs are 88.2 GB uncompressed and 20.2 GB
+xz-compressed (xz -6 up to n = 104, xz -1 from n = 105 on). The referee checked n = 92, 99 and
+100 with cake_lpr on 1 Jan 2027, and n = 104 on 2 Jan 2027. n = 108 is still to come.
 
 <!--CERT-->
 | n | K (shown impossible) | proof | kissat | drat-trim | proof size |
@@ -245,4 +249,5 @@ added the paragraph on the LRAT proofs for n = 92 and n = 99. No value or certif
 paragraph above now lists all three stages. No value or certificate changed.
 
 *Revision, 2 Jan 2027.* §4: LRAT proofs for the 32 cubes of n = 104 added, in a second repository
-(erdos-796-lrat-104). No value or certificate changed.
+(erdos-796-lrat-104); later the same day, LRAT proofs for the 32 cubes of n = 105, in two
+repositories (erdos-796-lrat-105a and -105b). No value or certificate changed.
