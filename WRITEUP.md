@@ -124,16 +124,19 @@ are split once more, on the next 3 elements, into 8 sub-cubes each (`code/refine
 `data/seq.jsonl`. It then confirms that the logs hold a drat-trim `s VERIFIED` line for each
 SHA-256 prefix.
 
-**LRAT proofs (added at the referee's request).** LRAT proofs are published in
-[alextorres94/erdos-796-lrat](https://github.com/alextorres94/erdos-796-lrat) for:
-- n = 92, all 16 cubes (31 Dec 2026);
-- n = 99, the whole CNF (31 Dec 2026);
-- n = 100, all 16 cubes (1 Jan 2027).
+**LRAT proofs (added at the referee's request).** LRAT proofs are published for:
+- n = 92, all 16 cubes (31 Dec 2026), in
+  [alextorres94/erdos-796-lrat](https://github.com/alextorres94/erdos-796-lrat);
+- n = 99, the whole CNF (31 Dec 2026), in the same repository;
+- n = 100, all 16 cubes (1 Jan 2027), in the same repository;
+- n = 104, all 32 cubes (2 Jan 2027), in
+  [alextorres94/erdos-796-lrat-104](https://github.com/alextorres94/erdos-796-lrat-104).
 
 They can be checked with cake_lpr without solving again. Each was made from a fresh kissat DRAT
-proof by drat-trim `-L`, and all 33 report `s VERIFIED`. The CNFs are the ones logged here, with
-the same SHA-256 prefixes. In total the proofs are 25.9 GB uncompressed and 5.4 GB
-xz-compressed. The referee checked n = 92 and n = 99 with cake_lpr on 1 Jan 2027.
+proof by drat-trim `-L`, and all 65 report `s VERIFIED`. The CNFs are the ones logged here, with
+the same SHA-256 prefixes. In total the proofs are 48.9 GB uncompressed and 10.2 GB
+xz-compressed. The referee checked n = 92 and n = 99 with cake_lpr on 1 Jan 2027, and n = 100
+the same day. n = 105 and n = 108 are still to come.
 
 <!--CERT-->
 | n | K (shown impossible) | proof | kissat | drat-trim | proof size |
@@ -240,3 +243,6 @@ added the paragraph on the LRAT proofs for n = 92 and n = 99. No value or certif
 
 *Revision, 1 Jan 2027.* §4: LRAT proofs for the 16 cubes of n = 100 added to erdos-796-lrat; the
 paragraph above now lists all three stages. No value or certificate changed.
+
+*Revision, 2 Jan 2027.* §4: LRAT proofs for the 32 cubes of n = 104 added, in a second repository
+(erdos-796-lrat-104). No value or certificate changed.
